@@ -1,0 +1,3 @@
+case,description,normal_filter_snr_db,narrow_filter_snr_db
+leakage,"Loud neighbour (+40 dB), 4.5 kHz spacing",15.1,33.2
+overlap,"Overlapping bands, 2 kHz spacing",3.2,4.6

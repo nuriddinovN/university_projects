@@ -1,0 +1,29 @@
+N,signal,max_abs_error,passed
+8,impulse,0.00e+00,True
+8,constant,3.72e-15,True
+8,cosine on a bin,2.52e-15,True
+8,cosine between bins,2.66e-15,True
+8,two tones with phase,3.54e-15,True
+8,random,5.69e-15,True
+8,complex exponential,5.35e-15,True
+16,impulse,0.00e+00,True
+16,constant,2.34e-14,True
+16,cosine on a bin,2.02e-14,True
+16,cosine between bins,1.29e-14,True
+16,two tones with phase,1.95e-14,True
+16,random,2.59e-14,True
+16,complex exponential,2.91e-14,True
+64,impulse,0.00e+00,True
+64,constant,2.39e-13,True
+64,cosine on a bin,2.26e-13,True
+64,cosine between bins,1.99e-13,True
+64,two tones with phase,2.01e-13,True
+64,random,2.64e-13,True
+64,complex exponential,1.59e-13,True
+128,impulse,0.00e+00,True
+128,constant,6.63e-13,True
+128,cosine on a bin,1.07e-12,True
+128,cosine between bins,7.62e-13,True
+128,two tones with phase,8.17e-13,True
+128,random,7.38e-13,True
+128,complex exponential,9.99e-13,True
