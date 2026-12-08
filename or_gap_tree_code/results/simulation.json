@@ -1,0 +1,77 @@
+{
+ "params": {
+  "rooms": 6,
+  "day": 600,
+  "turnover": 30,
+  "addons_per_day": 6,
+  "max_wait": 120,
+  "days": 300
+ },
+ "rows": [
+  {
+   "util": 0.5,
+   "achieved_util": 0.550287962962963,
+   "add_ons": 1800,
+   "aware_placed": 0.6105555555555555,
+   "aware_mean_wait": 28.058234758871702,
+   "naive_placed": 0.7755555555555556,
+   "naive_mean_wait": 22.51790830945559,
+   "naive_turnover_violations": 0.3173352435530086,
+   "naive_mean_shortfall": 15.984198645598195,
+   "tree_nodes_per_query": 6.080555555555556,
+   "list_elems_per_query": 26.97833333333333
+  },
+  {
+   "util": 0.6,
+   "achieved_util": 0.6302462962962962,
+   "add_ons": 1800,
+   "aware_placed": 0.44555555555555554,
+   "aware_mean_wait": 32.96384039900249,
+   "naive_placed": 0.6255555555555555,
+   "naive_mean_wait": 29.685612788632326,
+   "naive_turnover_violations": 0.38099467140319715,
+   "naive_mean_shortfall": 16.055944055944057,
+   "tree_nodes_per_query": 4.685555555555555,
+   "list_elems_per_query": 29.293333333333333
+  },
+  {
+   "util": 0.7,
+   "achieved_util": 0.6830574074074074,
+   "add_ons": 1800,
+   "aware_placed": 0.365,
+   "aware_mean_wait": 34.29528158295282,
+   "naive_placed": 0.5405555555555556,
+   "naive_mean_wait": 30.05858170606372,
+   "naive_turnover_violations": 0.40082219938335045,
+   "naive_mean_shortfall": 17.487179487179485,
+   "tree_nodes_per_query": 3.5166666666666666,
+   "list_elems_per_query": 31.084444444444443
+  },
+  {
+   "util": 0.8,
+   "achieved_util": 0.7051092592592593,
+   "add_ons": 1800,
+   "aware_placed": 0.33111111111111113,
+   "aware_mean_wait": 32.07382550335571,
+   "naive_placed": 0.5044444444444445,
+   "naive_mean_wait": 30.561674008810574,
+   "naive_turnover_violations": 0.4063876651982379,
+   "naive_mean_shortfall": 17.21951219512195,
+   "tree_nodes_per_query": 3.1166666666666667,
+   "list_elems_per_query": 31.747777777777777
+  },
+  {
+   "util": 0.9,
+   "achieved_util": 0.7057175925925926,
+   "add_ons": 1800,
+   "aware_placed": 0.325,
+   "aware_mean_wait": 34.817094017094014,
+   "naive_placed": 0.4955555555555556,
+   "naive_mean_wait": 32.01905829596413,
+   "naive_turnover_violations": 0.4125560538116592,
+   "naive_mean_shortfall": 16.85054347826087,
+   "tree_nodes_per_query": 3.175,
+   "list_elems_per_query": 31.92
+  }
+ ]
+}
