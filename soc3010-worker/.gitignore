@@ -1,0 +1,8 @@
+build/
+/worker
+/server
+/client
+jobs.log
+out/
+*.o
+*.d
