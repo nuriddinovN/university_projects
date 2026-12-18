@@ -98,13 +98,3 @@ docs/         protocol.md, worker-design.md  (read this one before the Q&A)
 | 1 | lost the server |
 | 2 | wrong command line |
 | 3 | could not connect |
-
-## Not done / limits (be honest about these)
-
-* No automatic reconnect: if the server dies, the worker kills its jobs and exits.
-* A job's output is limited to 4 MiB; the rest is discarded and logged.
-* A background process that a job leaves behind after its shell has exited
-  (`sleep 100 &` followed by `exit`) is not tracked. A timeout kills the whole
-  process group while the shell is still alive.
-* Sending a result can block the worker for up to 0.5 s if the server stops reading.
-* The wire protocol is defined in `docs/protocol.md`. The server must speak it.
