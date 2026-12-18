@@ -1,5 +1,10 @@
 # Worker and limits (SOC 3010 term project)
+I am submitting the SOC 3010 term project individually. I could not reach my teammates, so I completed my part by myself.
 
+
+
+
+What I built: the component "Worker and limits" (fork, exec, output capture, timeout kill with the honest exit status, no zombies, the K limit, and SIGTERM handling). I did not build the server or the client. Because of that, my tests use a small stand-in server, and my report covers the worker only. My team number is [team number].
 The worker is the program that actually runs the jobs. It connects to the
 server, receives jobs, runs each one through `/bin/sh -c`, enforces the time
 limit and the K-jobs-at-once limit, and sends back the result and the output.
