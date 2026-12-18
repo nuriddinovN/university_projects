@@ -1,8 +1,46 @@
-build/
-/worker
+# ---- Build output ------------------------------------------------------
+# Anchored with a leading "/": only the executables in the repository root.
+# (An unanchored "worker" would also hide the source folder src/worker/.)
 /server
+/worker
 /client
-jobs.log
-out/
+build/
+build-*/
 *.o
 *.d
+*.a
+*.so
+
+# ---- Created when the programs run (required by the assignment) --------
+jobs.log
+out/
+*.log
+
+# ---- Crash dumps and debugger/sanitizer leftovers ----------------------
+core
+core.*
+vgcore.*
+*.dSYM/
+perf.data*
+
+# ---- Local working files for the report (not part of the submission) ---
+# report.pdf is NOT listed here: it must be committed in the repository root.
+/report.docx
+/report_trace.sh
+/trace*.txt
+/trace*.check
+
+# ---- Editors and tools -------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.clangd/
+compile_commands.json
+tags
+.cache/
+
+# ---- Operating system --------------------------------------------------
+.DS_Store
+Thumbs.db
