@@ -1,4 +1,4 @@
-# Worker: how it works, and how to explain it
+## Worker: how it works, and how to explain it
 
 Read this before the Q&A. The rule in Details 1 is that code you cannot
 explain counts as absent, so the goal is that you can open any file below and
