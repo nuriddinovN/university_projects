@@ -183,11 +183,3 @@ places. Practise each once with `make check` afterwards.
 4. Log the exit status of every job in a different format: `describe` in `worker.c`.
 5. Cap output at 1 MiB: `PROTO_MAX_OUTPUT` in `protocol.h`. Which selfcheck line changes? (`t14`.)
 6. Remove `close(fds[1])` in `job_start` and run `make check`: the descriptor check fails.
-
-## 8. What is yours to say honestly
-
-The assignment allows AI. If you are asked how you built this, say what you
-actually did: what you wrote, what you generated, what you changed and tested.
-The question that matters in the Q&A is not who typed it but whether you
-understand it. Walk through sections 3 and 4 until you can draw the picture in
-section 1 from memory and explain every row in section 5 without looking.
